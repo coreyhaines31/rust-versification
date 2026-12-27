@@ -1,0 +1,24 @@
+[package]
+name = "versification"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Maps Bible references between versification systems (English, Hebrew, Septuagint, Vulgate, Byzantine). References only: no Bible text."
+license = "MIT"
+repository = "https://github.com/coreyhaines31/rust-versification"
+readme = "README.md"
+keywords = ["bible", "versification", "scripture", "reference"]
+categories = ["command-line-utilities", "text-processing"]
+include = ["src/**/*", "tools/**/*", "tests/**/*", "Cargo.toml", "Cargo.lock", "README.md", "LICENSE"]
+
+[lib]
+name = "versification"
+path = "src/lib.rs"
+
+[[bin]]
+name = "versify"
+path = "src/main.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

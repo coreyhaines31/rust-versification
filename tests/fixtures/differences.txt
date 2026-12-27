@@ -1,0 +1,586 @@
+Genesis: 2 known numbering differences
+eng Gen 31:55 = hebrew Gen 32:1
+    the Hebrew chapter break falls at a different verse
+eng Gen 32:1-32 = hebrew Gen 32:2-33
+    the Hebrew chapter break falls at a different verse
+Exodus: 5 known numbering differences
+eng Exod 8:1-4 = hebrew Exod 7:26-29
+    the Hebrew chapter break falls at a different verse
+eng Exod 8:5-32 = hebrew Exod 8:1-28
+    the Hebrew chapter break falls at a different verse
+eng Exod 22:1 = hebrew Exod 21:37
+    the Hebrew chapter break falls at a different verse
+eng Exod 22:2-31 = hebrew Exod 22:1-30
+    the Hebrew chapter break falls at a different verse
+lxx: not fully encoded (uncertain)
+    Septuagint Exodus 35-40 orders the tabernacle account differently; that order is not encoded
+Leviticus: 2 known numbering differences
+eng Lev 6:1-7 = hebrew Lev 5:20-26
+    the Hebrew chapter break falls at a different verse
+eng Lev 6:8-30 = hebrew Lev 6:1-23
+    the Hebrew chapter break falls at a different verse
+Numbers: 6 known numbering differences
+eng Num 16:36-50 = hebrew Num 17:1-15
+    the Hebrew chapter break falls at a different verse
+eng Num 17:1-13 = hebrew Num 17:16-28
+    the Hebrew chapter break falls at a different verse
+eng Num 26:1 ~ hebrew Num 25:19 (partial)
+    Hebrew 25:19 is the first half of English 26:1
+eng Num 26:1 ~ hebrew Num 26:1 (partial)
+    Hebrew 26:1 is the second half of English 26:1
+eng Num 29:40 = hebrew Num 30:1
+    the Hebrew chapter break falls at a different verse
+eng Num 30:1-16 = hebrew Num 30:2-17
+    the Hebrew chapter break falls at a different verse
+Deuteronomy: 6 known numbering differences
+eng Deut 12:32 = hebrew Deut 13:1
+    the Hebrew chapter break falls at a different verse
+eng Deut 13:1-18 = hebrew Deut 13:2-19
+    the Hebrew chapter break falls at a different verse
+eng Deut 22:30 = hebrew Deut 23:1
+    the Hebrew chapter break falls at a different verse
+eng Deut 23:1-25 = hebrew Deut 23:2-26
+    the Hebrew chapter break falls at a different verse
+eng Deut 29:1 = hebrew Deut 28:69
+    the Hebrew chapter break falls at a different verse
+eng Deut 29:2-29 = hebrew Deut 29:1-28
+    the Hebrew chapter break falls at a different verse
+Joshua: 0 known numbering differences
+Judges: 0 known numbering differences
+Ruth: 0 known numbering differences
+1 Samuel: 6 known numbering differences
+eng 1 Sam 20:42 ~ hebrew 1 Sam 20:42 (partial)
+    English 20:42 is split: its first half is Hebrew 20:42
+eng 1 Sam 20:42 ~ hebrew 1 Sam 21:1 (partial)
+    English 20:42 is split: its second half is Hebrew 21:1
+eng 1 Sam 21:1-15 = hebrew 1 Sam 21:2-16
+    the Hebrew chapter break falls at a different verse
+eng 1 Sam 23:29 = hebrew 1 Sam 24:1
+    the Hebrew chapter break falls at a different verse
+eng 1 Sam 24:1-22 = hebrew 1 Sam 24:2-23
+    the Hebrew chapter break falls at a different verse
+vulgate: not fully encoded (uncertain)
+    Vulgate numbering in 1 Samuel differs from English in places that are not encoded; other verses are assumed to match eng
+2 Samuel: 2 known numbering differences
+eng 2 Sam 18:33 = hebrew 2 Sam 19:1
+    the Hebrew chapter break falls at a different verse
+eng 2 Sam 19:1-43 = hebrew 2 Sam 19:2-44
+    the Hebrew chapter break falls at a different verse
+1 Kings: 7 known numbering differences
+eng 1 Kgs 4:21-34 = hebrew 1 Kgs 5:1-14
+    the Hebrew chapter break falls at a different verse
+eng 1 Kgs 5:1-18 = hebrew 1 Kgs 5:15-32
+    the Hebrew chapter break falls at a different verse
+eng 1 Kgs 22:43 ~ hebrew 1 Kgs 22:43 (partial)
+    English 22:43 is split: its first half is Hebrew 22:43
+eng 1 Kgs 22:43 ~ hebrew 1 Kgs 22:44 (partial)
+    English 22:43 is split: its second half is Hebrew 22:44
+eng 1 Kgs 22:44-53 = hebrew 1 Kgs 22:45-54
+    Hebrew splits English 22:43 in two, so later verses are one higher
+lxx: not fully encoded (uncertain)
+    Septuagint 3 Kingdoms adds and moves passages (such as 2:35a-o and 12:24a-z); those are not encoded
+vulgate: not fully encoded (uncertain)
+    Vulgate numbering in 1 Kings differs from English in places that are not encoded; other verses are assumed to match eng
+2 Kings: 2 known numbering differences
+eng 2 Kgs 11:21 = hebrew 2 Kgs 12:1
+    the Hebrew chapter break falls at a different verse
+eng 2 Kgs 12:1-21 = hebrew 2 Kgs 12:2-22
+    the Hebrew chapter break falls at a different verse
+1 Chronicles: 5 known numbering differences
+eng 1 Chr 6:1-15 = hebrew 1 Chr 5:27-41
+    the Hebrew chapter break falls at a different verse
+eng 1 Chr 6:16-81 = hebrew 1 Chr 6:1-66
+    the Hebrew chapter break falls at a different verse
+eng 1 Chr 12:4 ~ hebrew 1 Chr 12:4 (partial)
+    English 12:4 is split: its first half is Hebrew 12:4
+eng 1 Chr 12:4 ~ hebrew 1 Chr 12:5 (partial)
+    English 12:4 is split: its second half is Hebrew 12:5
+eng 1 Chr 12:5-40 = hebrew 1 Chr 12:6-41
+    Hebrew splits English 12:4 in two, so later verses are one higher
+2 Chronicles: 4 known numbering differences
+eng 2 Chr 2:1 = hebrew 2 Chr 1:18
+    the Hebrew chapter break falls at a different verse
+eng 2 Chr 2:2-18 = hebrew 2 Chr 2:1-17
+    the Hebrew chapter break falls at a different verse
+eng 2 Chr 14:1 = hebrew 2 Chr 13:23
+    the Hebrew chapter break falls at a different verse
+eng 2 Chr 14:2-15 = hebrew 2 Chr 14:1-14
+    the Hebrew chapter break falls at a different verse
+Ezra: 1 known numbering difference
+lxx: not fully encoded (uncertain)
+    Rahlfs prints Ezra and Nehemiah as 2 Esdras (Nehemiah 1-13 is 2 Esdras 11-23); that is not encoded
+Nehemiah: 8 known numbering differences
+eng Neh 4:1-6 = hebrew Neh 3:33-38
+    the Hebrew chapter break falls at a different verse
+eng Neh 4:7-23 = hebrew Neh 4:1-17
+    the Hebrew chapter break falls at a different verse
+eng Neh 7:68: no hebrew equivalent (uncertain)
+    English 7:68 is absent from most Hebrew manuscripts
+eng Neh 7:69-73 = hebrew Neh 7:68-72
+    Hebrew lacks English 7:68, so later verses are one lower
+eng Neh 9:38 = hebrew Neh 10:1
+    the Hebrew chapter break falls at a different verse
+eng Neh 10:1-39 = hebrew Neh 10:2-40
+    the Hebrew chapter break falls at a different verse
+lxx: not fully encoded (uncertain)
+    Rahlfs prints Ezra and Nehemiah as 2 Esdras (Nehemiah 1-13 is 2 Esdras 11-23); that is not encoded
+vulgate: not fully encoded (uncertain)
+    Vulgate numbering in Nehemiah differs from English in places that are not encoded; other verses are assumed to match eng
+Esther: 2 known numbering differences
+lxx: not fully encoded (uncertain)
+    Greek Esther adds six passages (Additions A-F); those are not encoded
+vulgate: not fully encoded (uncertain)
+    Vulgate Esther adds the Greek passages as 10:4-16:24; those are not encoded
+Job: 4 known numbering differences
+eng Job 41:1-8 = hebrew Job 40:25-32
+    the Hebrew chapter break falls at a different verse
+eng Job 41:9-34 = hebrew Job 41:1-26
+    the Hebrew chapter break falls at a different verse
+lxx: not fully encoded (uncertain)
+    Greek Job is shorter than the Hebrew; verse-by-verse differences are not encoded
+vulgate: not fully encoded (uncertain)
+    Vulgate numbering in Job differs from English in places that are not encoded; other verses are assumed to match eng
+Psalms: 138 known numbering differences
+hebrew Ps 3:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 3:1-8 = hebrew Ps 3:2-9
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 4:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 4:1-8 = hebrew Ps 4:2-9
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 5:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 5:1-12 = hebrew Ps 5:2-13
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 6:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 6:1-10 = hebrew Ps 6:2-11
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 7:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 7:1-17 = hebrew Ps 7:2-18
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 8:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 8:1-9 = hebrew Ps 8:2-10
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 9:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 9:1-20 = hebrew Ps 9:2-21
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 12:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 12:1-8 = hebrew Ps 12:2-9
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 18:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 18:1-50 = hebrew Ps 18:2-51
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 19:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 19:1-14 = hebrew Ps 19:2-15
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 20:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 20:1-9 = hebrew Ps 20:2-10
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 21:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 21:1-13 = hebrew Ps 21:2-14
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 22:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 22:1-31 = hebrew Ps 22:2-32
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 30:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 30:1-12 = hebrew Ps 30:2-13
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 31:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 31:1-24 = hebrew Ps 31:2-25
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 34:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 34:1-22 = hebrew Ps 34:2-23
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 36:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 36:1-12 = hebrew Ps 36:2-13
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 38:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 38:1-22 = hebrew Ps 38:2-23
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 39:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 39:1-13 = hebrew Ps 39:2-14
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 40:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 40:1-17 = hebrew Ps 40:2-18
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 41:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 41:1-13 = hebrew Ps 41:2-14
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 42:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 42:1-11 = hebrew Ps 42:2-12
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 44:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 44:1-26 = hebrew Ps 44:2-27
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 45:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 45:1-17 = hebrew Ps 45:2-18
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 46:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 46:1-11 = hebrew Ps 46:2-12
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 47:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 47:1-9 = hebrew Ps 47:2-10
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 48:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 48:1-14 = hebrew Ps 48:2-15
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 49:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 49:1-20 = hebrew Ps 49:2-21
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 53:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 53:1-6 = hebrew Ps 53:2-7
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 55:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 55:1-23 = hebrew Ps 55:2-24
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 56:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 56:1-13 = hebrew Ps 56:2-14
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 57:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 57:1-11 = hebrew Ps 57:2-12
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 58:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 58:1-11 = hebrew Ps 58:2-12
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 59:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 59:1-17 = hebrew Ps 59:2-18
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 61:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 61:1-8 = hebrew Ps 61:2-9
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 62:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 62:1-12 = hebrew Ps 62:2-13
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 63:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 63:1-11 = hebrew Ps 63:2-12
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 64:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 64:1-10 = hebrew Ps 64:2-11
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 65:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 65:1-13 = hebrew Ps 65:2-14
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 67:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 67:1-7 = hebrew Ps 67:2-8
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 68:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 68:1-35 = hebrew Ps 68:2-36
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 69:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 69:1-36 = hebrew Ps 69:2-37
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 70:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 70:1-5 = hebrew Ps 70:2-6
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 75:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 75:1-10 = hebrew Ps 75:2-11
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 76:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 76:1-12 = hebrew Ps 76:2-13
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 77:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 77:1-20 = hebrew Ps 77:2-21
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 80:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 80:1-19 = hebrew Ps 80:2-20
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 81:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 81:1-16 = hebrew Ps 81:2-17
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 83:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 83:1-18 = hebrew Ps 83:2-19
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 84:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 84:1-12 = hebrew Ps 84:2-13
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 85:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 85:1-13 = hebrew Ps 85:2-14
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 88:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 88:1-18 = hebrew Ps 88:2-19
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 89:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 89:1-52 = hebrew Ps 89:2-53
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 92:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 92:1-15 = hebrew Ps 92:2-16
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 102:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 102:1-28 = hebrew Ps 102:2-29
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 108:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 108:1-13 = hebrew Ps 108:2-14
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 140:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 140:1-13 = hebrew Ps 140:2-14
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 142:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 142:1-7 = hebrew Ps 142:2-8
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+hebrew Ps 51:1-2: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 51:1-19 = hebrew Ps 51:3-21
+    Hebrew numbers the superscription as verses 1-2; English prints it as an unnumbered heading
+hebrew Ps 52:1-2: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 52:1-9 = hebrew Ps 52:3-11
+    Hebrew numbers the superscription as verses 1-2; English prints it as an unnumbered heading
+hebrew Ps 54:1-2: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 54:1-7 = hebrew Ps 54:3-9
+    Hebrew numbers the superscription as verses 1-2; English prints it as an unnumbered heading
+hebrew Ps 60:1-2: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 60:1-12 = hebrew Ps 60:3-14
+    Hebrew numbers the superscription as verses 1-2; English prints it as an unnumbered heading
+hebrew Ps 13:1: no eng equivalent
+    superscription (title); English prints it as an unnumbered heading
+eng Ps 13:1-4 = hebrew Ps 13:2-5
+    Hebrew numbers the superscription as verse 1; English prints it as an unnumbered heading
+eng Ps 13:5-6 ~ hebrew Ps 13:6 (partial)
+    Hebrew 13:6 holds English 13:5 and 13:6
+hebrew Ps 10:1-18 = lxx Ps 9:22-39
+    Hebrew Psalms 9 and 10 are one Psalm (9) in Greek and Latin
+hebrew Ps 11-113 = lxx Ps 10-112
+    Greek and Latin number most Psalms one lower: Hebrew 9-10 and 114-115 are joined, 116 and 147 are split
+hebrew Ps 114:1-8 = lxx Ps 113:1-8
+    Hebrew Psalms 114 and 115 are one Psalm (113) in Greek and Latin
+hebrew Ps 115:1-18 = lxx Ps 113:9-26
+    Hebrew Psalms 114 and 115 are one Psalm (113) in Greek and Latin
+hebrew Ps 116:1-9 = lxx Ps 114:1-9
+    Hebrew Psalm 116 is two Psalms (114 and 115) in Greek and Latin
+hebrew Ps 116:10-19 = lxx Ps 115:1-10
+    Hebrew Psalm 116 is two Psalms (114 and 115) in Greek and Latin
+hebrew Ps 117-146 = lxx Ps 116-145
+    Greek and Latin number most Psalms one lower: Hebrew 9-10 and 114-115 are joined, 116 and 147 are split
+hebrew Ps 147:1-11 = lxx Ps 146:1-11
+    Hebrew Psalm 147 is two Psalms (146 and 147) in Greek and Latin
+hebrew Ps 147:12-20 = lxx Ps 147:1-9
+    Hebrew Psalm 147 is two Psalms (146 and 147) in Greek and Latin
+lxx Ps 151:1-7: no hebrew equivalent
+    Psalm 151 is in the Septuagint only
+lxx Ps 151:1-7: no vulgate equivalent
+    Psalm 151 is in the Septuagint but not the Vulgate
+Proverbs: 1 known numbering difference
+lxx: not fully encoded (uncertain)
+    Septuagint Proverbs 24-31 orders sections differently; that order is not encoded
+Ecclesiastes: 3 known numbering differences
+eng Eccl 5:1 = hebrew Eccl 4:17
+    the Hebrew chapter break falls at a different verse
+eng Eccl 5:2-20 = hebrew Eccl 5:1-19
+    the Hebrew chapter break falls at a different verse
+vulgate: not fully encoded (uncertain)
+    Vulgate numbering in Ecclesiastes differs from English in places that are not encoded; other verses are assumed to match eng
+Song of Songs: 3 known numbering differences
+eng Song 6:13 = hebrew Song 7:1
+    the Hebrew chapter break falls at a different verse
+eng Song 7:1-13 = hebrew Song 7:2-14
+    the Hebrew chapter break falls at a different verse
+vulgate: not fully encoded (uncertain)
+    Vulgate numbering in Song of Songs differs from English in places that are not encoded; other verses are assumed to match eng
+Isaiah: 5 known numbering differences
+eng Isa 9:1 = hebrew Isa 8:23
+    the Hebrew chapter break falls at a different verse
+eng Isa 9:2-21 = hebrew Isa 9:1-20
+    the Hebrew chapter break falls at a different verse
+eng Isa 63:19 ~ hebrew Isa 63:19 (partial)
+    Hebrew 63:19 holds English 63:19 and 64:1
+eng Isa 64:1 ~ hebrew Isa 63:19 (partial)
+    English 64:1 is the second half of Hebrew 63:19
+eng Isa 64:2-12 = hebrew Isa 64:1-11
+    the Hebrew chapter break falls at a different verse
+Jeremiah: 3 known numbering differences
+eng Jer 9:1 = hebrew Jer 8:23
+    the Hebrew chapter break falls at a different verse
+eng Jer 9:2-26 = hebrew Jer 9:1-25
+    the Hebrew chapter break falls at a different verse
+lxx: not fully encoded (uncertain)
+    Septuagint Jeremiah moves the oracles against the nations (Hebrew 46-51) after 25:13 and renumbers chapters 25-51; that is not encoded
+Lamentations: 0 known numbering differences
+Ezekiel: 2 known numbering differences
+eng Ezek 20:45-49 = hebrew Ezek 21:1-5
+    the Hebrew chapter break falls at a different verse
+eng Ezek 21:1-32 = hebrew Ezek 21:6-37
+    the Hebrew chapter break falls at a different verse
+Daniel: 13 known numbering differences
+eng Dan 4:1-3 = hebrew Dan 3:31-33
+    the Hebrew chapter break falls at a different verse
+eng Dan 4:4-37 = hebrew Dan 4:1-34
+    the Hebrew chapter break falls at a different verse
+eng Dan 5:31 = hebrew Dan 6:1
+    the Hebrew chapter break falls at a different verse
+eng Dan 6:1-28 = hebrew Dan 6:2-29
+    the Hebrew chapter break falls at a different verse
+lxx Dan 3:24-90: no hebrew equivalent
+    Greek addition: the Prayer of Azariah and the Song of the Three Young Men
+hebrew Dan 3:24-33 = lxx Dan 3:91-100
+    the Greek additions take 3:24-90, so the rest of chapter 3 follows them
+lxx: not fully encoded (uncertain)
+    Old Greek and Theodotion differ in Daniel 4-6; only the chapter 3 additions are encoded
+vulgate Dan 3:24-90: no eng equivalent
+    Greek addition: the Prayer of Azariah and the Song of the Three Young Men
+eng Dan 3:24-30 = vulgate Dan 3:91-97
+    the Greek additions take 3:24-90, so the rest of chapter 3 follows them
+eng Dan 4:1-3 = vulgate Dan 3:98-100
+    the Vulgate ends chapter 3 with English 4:1-3
+eng Dan 4:4-37 = vulgate Dan 4:1-34
+    the Vulgate ends chapter 3 with English 4:1-3
+vulgate Dan 13:1-64: no eng equivalent
+    Greek addition: Susanna
+vulgate Dan 14:1-42: no eng equivalent
+    Greek addition: Bel and the Dragon
+Hosea: 9 known numbering differences
+eng Hos 1:10-11 = hebrew Hos 2:1-2
+    the Hebrew chapter break falls at a different verse
+eng Hos 2:1-23 = hebrew Hos 2:3-25
+    the Hebrew chapter break falls at a different verse
+eng Hos 11:12 = hebrew Hos 12:1
+    the Hebrew chapter break falls at a different verse
+eng Hos 12:1-14 = hebrew Hos 12:2-15
+    the Hebrew chapter break falls at a different verse
+eng Hos 13:16 = hebrew Hos 14:1
+    the Hebrew chapter break falls at a different verse
+eng Hos 14:1-9 = hebrew Hos 14:2-10
+    the Hebrew chapter break falls at a different verse
+eng Hos 13:16 = vulgate Hos 14:1
+    the Vulgate chapter break falls at a different verse
+eng Hos 14:1-9 = vulgate Hos 14:2-10
+    the Vulgate chapter break falls at a different verse
+vulgate: not fully encoded (uncertain)
+    Vulgate numbering in Hosea differs from English in places that are not encoded; other verses are assumed to match eng
+Joel: 2 known numbering differences
+eng Joel 2:28-32 = hebrew Joel 3:1-5
+    Hebrew makes English 2:28-32 its own chapter 3
+eng Joel 3:1-21 = hebrew Joel 4:1-21
+    Hebrew Joel has four chapters: English chapter 3 is Hebrew chapter 4
+Amos: 0 known numbering differences
+Obadiah: 0 known numbering differences
+Jonah: 4 known numbering differences
+eng Jonah 1:17 = hebrew Jonah 2:1
+    the Hebrew chapter break falls at a different verse
+eng Jonah 2:1-10 = hebrew Jonah 2:2-11
+    the Hebrew chapter break falls at a different verse
+eng Jonah 1:17 = vulgate Jonah 2:1
+    the Vulgate chapter break falls at a different verse
+eng Jonah 2:1-10 = vulgate Jonah 2:2-11
+    the Vulgate chapter break falls at a different verse
+Micah: 2 known numbering differences
+eng Mic 5:1 = hebrew Mic 4:14
+    the Hebrew chapter break falls at a different verse
+eng Mic 5:2-15 = hebrew Mic 5:1-14
+    the Hebrew chapter break falls at a different verse
+Nahum: 2 known numbering differences
+eng Nah 1:15 = hebrew Nah 2:1
+    the Hebrew chapter break falls at a different verse
+eng Nah 2:1-13 = hebrew Nah 2:2-14
+    the Hebrew chapter break falls at a different verse
+Habakkuk: 0 known numbering differences
+Zephaniah: 0 known numbering differences
+Haggai: 0 known numbering differences
+Zechariah: 2 known numbering differences
+eng Zech 1:18-21 = hebrew Zech 2:1-4
+    the Hebrew chapter break falls at a different verse
+eng Zech 2:1-13 = hebrew Zech 2:5-17
+    the Hebrew chapter break falls at a different verse
+Malachi: 3 known numbering differences
+eng Mal 4:1-6 = hebrew Mal 3:19-24
+    Hebrew Malachi has three chapters: English chapter 4 is Hebrew 3:19-24
+hebrew Mal 3:22 = lxx Mal 3:24 (uncertain)
+    the Septuagint puts the verse about the law of Moses after the two Elijah verses
+hebrew Mal 3:23-24 = lxx Mal 3:22-23 (uncertain)
+    the Septuagint puts the verse about the law of Moses after the two Elijah verses
+Matthew: 0 known numbering differences
+Mark: 0 known numbering differences
+Luke: 0 known numbering differences
+John: 0 known numbering differences
+Acts: 0 known numbering differences
+Romans: 1 known numbering difference
+eng Rom 16:25-27 = byz Rom 14:24-26
+    the Byzantine text places the closing doxology after 14:23
+1 Corinthians: 0 known numbering differences
+2 Corinthians: 2 known numbering differences
+eng 2 Cor 13:12-13 ~ vulgate 2 Cor 13:12 (partial)
+    Vulgate 13:12 holds English 13:12 and 13:13
+eng 2 Cor 13:14 = vulgate 2 Cor 13:13
+    Vulgate 13:12 holds English 13:12 and 13:13, so 13:14 is 13:13
+Galatians: 0 known numbering differences
+Ephesians: 0 known numbering differences
+Philippians: 0 known numbering differences
+Colossians: 0 known numbering differences
+1 Thessalonians: 0 known numbering differences
+2 Thessalonians: 0 known numbering differences
+1 Timothy: 0 known numbering differences
+2 Timothy: 0 known numbering differences
+Titus: 0 known numbering differences
+Philemon: 0 known numbering differences
+Hebrews: 0 known numbering differences
+James: 0 known numbering differences
+1 Peter: 0 known numbering differences
+2 Peter: 0 known numbering differences
+1 John: 0 known numbering differences
+2 John: 0 known numbering differences
+3 John: 1 known numbering difference
+eng 3 John 1:14 ~ vulgate 3 John 1:14-15 (partial)
+    English 14 is split into Vulgate 14 and 15
+Jude: 0 known numbering differences
+Revelation: 2 known numbering differences
+eng Rev 13:1 ~ vulgate Rev 12:18 (partial)
+    English 13:1 is split: its first sentence is Vulgate 12:18
+eng Rev 13:1 ~ vulgate Rev 13:1 (partial)
+    English 13:1 is split: its first sentence is Vulgate 12:18
