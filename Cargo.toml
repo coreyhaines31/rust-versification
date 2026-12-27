@@ -15,6 +15,9 @@ include = ["src/**/*", "tools/**/*", "tests/**/*", "Cargo.toml", "Cargo.lock", "
 name = "versification"
 path = "src/lib.rs"
 
+[[bin]]
+name = "versify"
+path = "src/main.rs"
 
 [dependencies]
 serde = { version = "1", features = ["derive"] }
